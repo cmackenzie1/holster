@@ -24,8 +24,8 @@ curl https://dns.mirio.dev/example.com?type=NS&format=json
 
 ## Content negotiation
 
-| Accept / format | Response |
-| --- | --- |
-| `text/html` | Interactive lookup tool (browser) or per-query result page |
+| Accept / format                      | Response                                                                                                                |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| `text/html`                          | Interactive lookup tool (browser) or per-query result page                                                              |
 | `application/json` or `?format=json` | Raw [DoH JSON](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/) payload |
-| *(default)* | Zone-style plain text: `name\tTTL\tIN\tTYPE\tdata` |
+| _(default)_                          | Zone-style plain text: `name\tTTL\tIN\tTYPE\tdata`                                                                      |

@@ -13,13 +13,13 @@ pnpm i jsr:@cmackenzie1/condition
 ### Basic Example
 
 ```typescript
-import { Condition } from '@cmackenzie1/condition';
+import { Condition } from "@cmackenzie1/condition";
 
 // Create a condition for user data
 interface UserData {
-  id: string;
-  name: string;
-  email: string;
+	id: string;
+	name: string;
+	email: string;
 }
 
 const userDataNotifier = new Condition<UserData>();
@@ -27,71 +27,71 @@ const userDataNotifier = new Condition<UserData>();
 // Client waits for data (with 5 second timeout)
 const result = await userDataNotifier.wait(5000);
 
-if (result.status === 'ready') {
-  console.log('User data received:', result.data);
+if (result.status === "ready") {
+	console.log("User data received:", result.data);
 } else {
-  console.log('Timeout: No data received within 5 seconds');
+	console.log("Timeout: No data received within 5 seconds");
 }
 
 // From another part of your application, notify waiting clients
 userDataNotifier.notifyAll({
-  id: '123',
-  name: 'John Doe',
-  email: 'john@example.com'
+	id: "123",
+	name: "John Doe",
+	email: "john@example.com",
 });
 ```
 
 ### Long Polling Example
 
 ```typescript
-import { Condition } from '@cmackenzie1/condition';
+import { Condition } from "@cmackenzie1/condition";
 
 // Server-side implementation
 class MessageQueue {
-  private messageCondition = new Condition<string>();
+	private messageCondition = new Condition<string>();
 
-  async waitForMessage(timeoutMs = 30000) {
-    return this.messageCondition.wait(timeoutMs);
-  }
+	async waitForMessage(timeoutMs = 30000) {
+		return this.messageCondition.wait(timeoutMs);
+	}
 
-  publishMessage(message: string) {
-    this.messageCondition.notifyAll(message);
-  }
+	publishMessage(message: string) {
+		this.messageCondition.notifyAll(message);
+	}
 }
 
 // Usage in an HTTP handler
 const messageQueue = new MessageQueue();
 
 // Endpoint for long polling
-app.get('/poll', async (req, res) => {
-  const result = await messageQueue.waitForMessage(30000);
+app.get("/poll", async (req, res) => {
+	const result = await messageQueue.waitForMessage(30000);
 
-  if (result.status === 'ready') {
-    res.json({ message: result.data });
-  } else {
-    res.status(204).send(); // No content
-  }
+	if (result.status === "ready") {
+		res.json({ message: result.data });
+	} else {
+		res.status(204).send(); // No content
+	}
 });
 
 // Endpoint to publish messages
-app.post('/message', (req, res) => {
-  messageQueue.publishMessage(req.body.message);
-  res.send('Message published');
+app.post("/message", (req, res) => {
+	messageQueue.publishMessage(req.body.message);
+	res.send("Message published");
 });
 ```
 
 ### Signaling Without Data
 
 ```typescript
-import { Condition } from '@cmackenzie1/condition';
+import { Condition } from "@cmackenzie1/condition";
 
 // Create a simple signal notifier
 const readySignal = new Condition<void>();
 
 // Wait for a ready signal
 const result = await readySignal.wait(10000);
-if (result.status === 'ready') {
-  console.log('System is ready!');
+if (result.status === "ready") {
+	console.log("System is ready!");
 }
 
 // Signal that system is ready (no data needed)
@@ -101,7 +101,7 @@ readySignal.notifyAll();
 ### Multiple Waiters
 
 ```typescript
-import { Condition } from '@cmackenzie1/condition';
+import { Condition } from "@cmackenzie1/condition";
 
 const dataNotifier = new Condition<number[]>();
 
@@ -116,9 +116,9 @@ dataNotifier.notifyAll([1, 2, 3, 4, 5]);
 // All clients receive the same data
 const results = await Promise.all([client1, client2, client3]);
 results.forEach((result, index) => {
-  if (result.status === 'ready') {
-    console.log(`Client ${index + 1} received:`, result.data);
-  }
+	if (result.status === "ready") {
+		console.log(`Client ${index + 1} received:`, result.data);
+	}
 });
 ```
 

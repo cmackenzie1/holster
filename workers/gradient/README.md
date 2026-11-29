@@ -60,24 +60,24 @@ document.getElementById("avatar").innerHTML = svg;
 
 ```js
 fetch("https://gradient.mirio.dev/username?size=64")
-  .then(res => res.text())
-  .then(svg => {
-    document.getElementById("avatar").innerHTML = svg;
-  });
+	.then((res) => res.text())
+	.then((svg) => {
+		document.getElementById("avatar").innerHTML = svg;
+	});
 ```
 
 ## Parameters
 
-| Parameter | Default | Description |
-| --- | --- | --- |
-| `size` | 128 | Square size in px (1-1024) |
-| `w`, `h` | 128 | Width and height separately |
-| `base` | auto | Base color — name or hex (`#ff6600`) |
-| `shape` | rect | `circle` for round avatars |
-| `type` | linear | `radial` for radial gradients |
-| `stops` | 2 | Number of color stops (2-5) |
-| `texture` | none | `noise` for subtle texture overlay |
-| `initials` | none | `true` to auto-extract, or pass value e.g. `JD` (max 4 chars) |
+| Parameter  | Default | Description                                                   |
+| ---------- | ------- | ------------------------------------------------------------- |
+| `size`     | 128     | Square size in px (1-1024)                                    |
+| `w`, `h`   | 128     | Width and height separately                                   |
+| `base`     | auto    | Base color — name or hex (`#ff6600`)                          |
+| `shape`    | rect    | `circle` for round avatars                                    |
+| `type`     | linear  | `radial` for radial gradients                                 |
+| `stops`    | 2       | Number of color stops (2-5)                                   |
+| `texture`  | none    | `noise` for subtle texture overlay                            |
+| `initials` | none    | `true` to auto-extract, or pass value e.g. `JD` (max 4 chars) |
 
 ## Colors
 

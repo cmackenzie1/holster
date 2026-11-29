@@ -26,19 +26,19 @@ graph TD
 
 ## Tech Stack
 
-| Layer | Technology |
-|-------|-----------|
-| **Runtime** | [Cloudflare Workers](https://developers.cloudflare.com/workers/) |
-| **Framework** | [TanStack Start](https://tanstack.com/start) (React SSR) |
-| **Routing** | [TanStack Router](https://tanstack.com/router) (file-based) |
-| **Database** | PostgreSQL via [Hyperdrive](https://developers.cloudflare.com/hyperdrive/) |
-| **ORM** | [Drizzle](https://orm.drizzle.team/) |
-| **Storage** | [Cloudflare R2](https://developers.cloudflare.com/r2/) |
-| **Auth** | [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) (JWT) |
+| Layer               | Technology                                                                                                             |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Runtime**         | [Cloudflare Workers](https://developers.cloudflare.com/workers/)                                                       |
+| **Framework**       | [TanStack Start](https://tanstack.com/start) (React SSR)                                                               |
+| **Routing**         | [TanStack Router](https://tanstack.com/router) (file-based)                                                            |
+| **Database**        | PostgreSQL via [Hyperdrive](https://developers.cloudflare.com/hyperdrive/)                                             |
+| **ORM**             | [Drizzle](https://orm.drizzle.team/)                                                                                   |
+| **Storage**         | [Cloudflare R2](https://developers.cloudflare.com/r2/)                                                                 |
+| **Auth**            | [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) (JWT)                           |
 | **Text Extraction** | [Apache Tika](https://tika.apache.org/) 3.2 via [Cloudflare Containers](https://developers.cloudflare.com/containers/) |
-| **AI** | [Workers AI](https://developers.cloudflare.com/workers-ai/) (`@cf/meta/llama-3.1-8b-instruct`) |
-| **Queue** | [Cloudflare Queues](https://developers.cloudflare.com/queues/) |
-| **Styling** | [Tailwind CSS](https://tailwindcss.com/) 4.0 |
+| **AI**              | [Workers AI](https://developers.cloudflare.com/workers-ai/) (`@cf/meta/llama-3.1-8b-instruct`)                         |
+| **Queue**           | [Cloudflare Queues](https://developers.cloudflare.com/queues/)                                                         |
+| **Styling**         | [Tailwind CSS](https://tailwindcss.com/) 4.0                                                                           |
 
 ## Features
 
@@ -84,29 +84,29 @@ After text extraction, Workers AI classifies each document:
 
 ## Cloudflare Bindings
 
-| Binding | Type | Purpose |
-|---------|------|---------|
-| `HYPERDRIVE` | Hyperdrive | PostgreSQL connection pooling and caching |
-| `R2` | R2 Bucket | Document and email file storage |
-| `AI` | Workers AI | Document classification |
-| `TIKA_CONTAINER` | Durable Object | Apache Tika container orchestration |
-| `DOCUMENT_PROCESS_QUEUE` | Queue | Async document processing pipeline |
-| `EMAIL` | Send Email | Outbound email (reserved) |
-| `CF_VERSION_METADATA` | Version Metadata | Deployed version ID and git SHA tag |
+| Binding                  | Type             | Purpose                                   |
+| ------------------------ | ---------------- | ----------------------------------------- |
+| `HYPERDRIVE`             | Hyperdrive       | PostgreSQL connection pooling and caching |
+| `R2`                     | R2 Bucket        | Document and email file storage           |
+| `AI`                     | Workers AI       | Document classification                   |
+| `TIKA_CONTAINER`         | Durable Object   | Apache Tika container orchestration       |
+| `DOCUMENT_PROCESS_QUEUE` | Queue            | Async document processing pipeline        |
+| `EMAIL`                  | Send Email       | Outbound email (reserved)                 |
+| `CF_VERSION_METADATA`    | Version Metadata | Deployed version ID and git SHA tag       |
 
 ## Database
 
 Managed with [Drizzle ORM](https://orm.drizzle.team/) and PostgreSQL. Migrations live in `drizzle/`.
 
-| Table | Purpose |
-|-------|---------|
-| `documents` | Document metadata, extracted content, and a generated `tsvector` search index |
-| `files` | File records with R2 object keys, MIME types, and checksums |
-| `tags` | Color-coded categorization labels |
-| `document_tags` | Many-to-many join between documents and tags |
-| `correspondents` | Sender and source entities |
-| `document_suggestions` | AI-generated tag/correspondent suggestions with confidence scores |
-| `incoming_emails` | Audit log for email imports |
+| Table                  | Purpose                                                                       |
+| ---------------------- | ----------------------------------------------------------------------------- |
+| `documents`            | Document metadata, extracted content, and a generated `tsvector` search index |
+| `files`                | File records with R2 object keys, MIME types, and checksums                   |
+| `tags`                 | Color-coded categorization labels                                             |
+| `document_tags`        | Many-to-many join between documents and tags                                  |
+| `correspondents`       | Sender and source entities                                                    |
+| `document_suggestions` | AI-generated tag/correspondent suggestions with confidence scores             |
+| `incoming_emails`      | Audit log for email imports                                                   |
 
 All tables use soft deletes (`deleted_at` column) and timestamp tracking (`created_at`, `updated_at`).
 

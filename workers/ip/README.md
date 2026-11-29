@@ -28,27 +28,27 @@ curl -6 https://ip.mirio.dev
 
 ## Endpoints
 
-| Path | Description |
-| --- | --- |
-| `/` | Client IP address |
-| `/<property>` | Value of a specific property |
-| `/json` | IP and all Cloudflare request metadata as JSON |
-| `/help` | Plain text usage information |
+| Path          | Description                                    |
+| ------------- | ---------------------------------------------- |
+| `/`           | Client IP address                              |
+| `/<property>` | Value of a specific property                   |
+| `/json`       | IP and all Cloudflare request metadata as JSON |
+| `/help`       | Plain text usage information                   |
 
 ## Properties
 
-| Property | Description | Example |
-| --- | --- | --- |
-| `asn` | ASN of the incoming request | `209` |
-| `aso` | Organization which owns the ASN | `CenturyLink` |
-| `city` | City of the incoming request | `Seattle` |
-| `colo` | IATA airport code of the Cloudflare data center | `SEA` |
-| `country` | Two-letter country code | `US` |
-| `latlong` | Latitude and longitude (CSV) | `47.57410,-122.39750` |
-| `region` | ISO 3166-2 region name | `Washington` |
-| `tlsCipher` | TLS cipher used for the connection | `AEAD-AES128-GCM-SHA256` |
-| `tlsVersion` | TLS version used for the connection | `TLSv1.3` |
-| `timezone` | Timezone of the incoming request | `America/Los_Angeles` |
+| Property     | Description                                     | Example                  |
+| ------------ | ----------------------------------------------- | ------------------------ |
+| `asn`        | ASN of the incoming request                     | `209`                    |
+| `aso`        | Organization which owns the ASN                 | `CenturyLink`            |
+| `city`       | City of the incoming request                    | `Seattle`                |
+| `colo`       | IATA airport code of the Cloudflare data center | `SEA`                    |
+| `country`    | Two-letter country code                         | `US`                     |
+| `latlong`    | Latitude and longitude (CSV)                    | `47.57410,-122.39750`    |
+| `region`     | ISO 3166-2 region name                          | `Washington`             |
+| `tlsCipher`  | TLS cipher used for the connection              | `AEAD-AES128-GCM-SHA256` |
+| `tlsVersion` | TLS version used for the connection             | `TLSv1.3`                |
+| `timezone`   | Timezone of the incoming request                | `America/Los_Angeles`    |
 
 ## Content Negotiation
 

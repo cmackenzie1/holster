@@ -48,13 +48,14 @@ This is an SSR application. **Cloudflare bindings (HYPERDRIVE, R2) are only avai
 Use these patterns when you need database or R2 access:
 
 **1. Server Functions (`createServerFn`)**
+
 ```typescript
 import { createServerFn } from "@tanstack/react-start";
 import { env } from "cloudflare:workers";
 
 const getDocuments = createServerFn({ method: "GET" }).handler(async () => {
-  const db = createDbFromHyperdrive(env.HYPERDRIVE);
-  return db.select().from(documents);
+	const db = createDbFromHyperdrive(env.HYPERDRIVE);
+	return db.select().from(documents);
 });
 ```
 
@@ -66,39 +67,41 @@ Use `createMiddleware` with `inputValidator` - NOT `.validator()` on the server 
 import { createServerFn, createMiddleware } from "@tanstack/react-start";
 
 const myMiddleware = createMiddleware({ type: "function" })
-  .inputValidator((data: { id: string }) => data)
-  .server(({ next }) => next());
+	.inputValidator((data: { id: string }) => data)
+	.server(({ next }) => next());
 
 const getDocument = createServerFn({ method: "GET" })
-  .middleware([myMiddleware])
-  .handler(async ({ data }) => {
-    // data.id is typed
-  });
+	.middleware([myMiddleware])
+	.handler(async ({ data }) => {
+		// data.id is typed
+	});
 
 // Call with: getDocument({ data: { id: "123" } })
 ```
 
 **2. Route Loaders**
+
 ```typescript
 export const Route = createFileRoute("/")({
-  component: Dashboard,
-  loader: () => getDocuments(), // Executes on server
+	component: Dashboard,
+	loader: () => getDocuments(), // Executes on server
 });
 ```
 
 **3. API Route Handlers**
+
 ```typescript
 import { env } from "cloudflare:workers";
 
 export const Route = createFileRoute("/api/upload")({
-  server: {
-    handlers: {
-      POST: async ({ request }) => {
-        // Access env.HYPERDRIVE, env.R2 here
-        return json({ success: true });
-      }
-    }
-  }
+	server: {
+		handlers: {
+			POST: async ({ request }) => {
+				// Access env.HYPERDRIVE, env.R2 here
+				return json({ success: true });
+			},
+		},
+	},
 });
 ```
 
@@ -117,20 +120,21 @@ export const Route = createFileRoute("/api/upload")({
 
 Configured in `wrangler.jsonc`:
 
-| Binding | Type | Description |
-|---------|------|-------------|
-| `HYPERDRIVE` | Hyperdrive | PostgreSQL connection proxy |
-| `R2` | R2 Bucket | Document file storage (`paperless-documents`) |
-| `EMAIL` | SendEmail | Email sending capability (for future use) |
-| `CF_VERSION_METADATA` | WorkerVersionMetadata | Worker version ID and tag (git SHA) |
+| Binding               | Type                  | Description                                   |
+| --------------------- | --------------------- | --------------------------------------------- |
+| `HYPERDRIVE`          | Hyperdrive            | PostgreSQL connection proxy                   |
+| `R2`                  | R2 Bucket             | Document file storage (`paperless-documents`) |
+| `EMAIL`               | SendEmail             | Email sending capability (for future use)     |
+| `CF_VERSION_METADATA` | WorkerVersionMetadata | Worker version ID and tag (git SHA)           |
 
 **Environment Variables**:
 
-| Variable | Description |
-|----------|-------------|
+| Variable                | Description                                                                                 |
+| ----------------------- | ------------------------------------------------------------------------------------------- |
 | `ALLOWED_EMAIL_SENDERS` | Comma-separated list of allowed sender email addresses for email import. Empty = allow all. |
 
 Access via:
+
 ```typescript
 import { env } from "cloudflare:workers";
 // Use env.HYPERDRIVE, env.R2, env.ALLOWED_EMAIL_SENDERS, etc. directly
@@ -141,6 +145,7 @@ import { env } from "cloudflare:workers";
 **ORM**: Drizzle with PostgreSQL dialect
 
 **Key Tables**:
+
 - `documents` - Document metadata (title, content, ASN, dates)
 - `files` - File records linked to documents (R2 object keys, hashes)
 - `tags` - Categorization tags with colors
@@ -149,6 +154,7 @@ import { env } from "cloudflare:workers";
 - `incoming_emails` - Email import audit log (sender, status, documents created)
 
 **Commands**:
+
 ```bash
 pnpm db:generate  # Generate migrations from schema changes
 pnpm db:push      # Push schema to database
@@ -162,7 +168,7 @@ Files are stored with keys like: `documents/{timestamp}/{filename}`
 ```typescript
 // Upload
 await env.R2.put(objectKey, file, {
-  httpMetadata: { contentType: file.type }
+	httpMetadata: { contentType: file.type },
 });
 
 // Retrieve
@@ -174,6 +180,7 @@ const object = await env.R2.get(objectKey);
 The worker supports importing documents via email. Emails are processed by the `email()` handler in `server.ts`.
 
 **How it works:**
+
 1. Email arrives at configured address (set up via Cloudflare Email Routing)
 2. Sender is checked against `ALLOWED_EMAIL_SENDERS` (rejected if not allowed)
 3. Raw email is stored in R2 at `emails/{timestamp}/{sender}.eml`
@@ -182,6 +189,7 @@ The worker supports importing documents via email. Emails are processed by the `
 6. Import is logged to `incoming_emails` table with status (processed/ignored/failed)
 
 **Configuration:**
+
 ```jsonc
 // wrangler.jsonc
 "vars": {
@@ -190,6 +198,7 @@ The worker supports importing documents via email. Emails are processed by the `
 ```
 
 **Database table**: `incoming_emails` tracks all incoming emails with:
+
 - `from`, `to`, `subject` - Email metadata
 - `rawEmailKey` - R2 key for the original `.eml` file
 - `status` - `processed`, `ignored`, or `failed`
@@ -217,25 +226,25 @@ Use wide event logging - emit ONE context-rich JSON log per request in a `finall
 
 ```typescript
 const handler = async () => {
-  const startTime = Date.now();
-  const wideEvent: Record<string, unknown> = {
-    function: "myFunction",
-    timestamp: new Date().toISOString(),
-  };
+	const startTime = Date.now();
+	const wideEvent: Record<string, unknown> = {
+		function: "myFunction",
+		timestamp: new Date().toISOString(),
+	};
 
-  try {
-    // ... business logic, add context as you go
-    wideEvent.document = { id, found: true };
-    wideEvent.outcome = "success";
-    return result;
-  } catch (error) {
-    wideEvent.outcome = "error";
-    wideEvent.error = { message: error.message, type: error.name };
-    throw error;
-  } finally {
-    wideEvent.duration_ms = Date.now() - startTime;
-    console.log(JSON.stringify(wideEvent));
-  }
+	try {
+		// ... business logic, add context as you go
+		wideEvent.document = { id, found: true };
+		wideEvent.outcome = "success";
+		return result;
+	} catch (error) {
+		wideEvent.outcome = "error";
+		wideEvent.error = { message: error.message, type: error.name };
+		throw error;
+	} finally {
+		wideEvent.duration_ms = Date.now() - startTime;
+		console.log(JSON.stringify(wideEvent));
+	}
 };
 ```
 

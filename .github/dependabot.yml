@@ -13,12 +13,12 @@ updates:
       production-dependencies:
         dependency-type: "production"
       dev-dependencies:
-        dependency-type: "development"  
+        dependency-type: "development"
     ignore:
       # ignore Vitest major updates
       - dependency-name: "vitest"
         update-types: ["version-update:semver-major"]
-   
+
   - package-ecosystem: "github-actions"
     directory: ".github/workflows"
     schedule:
