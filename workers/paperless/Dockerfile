@@ -1,1 +1,1 @@
-FROM apache/tika:3.2.3.0-full
+FROM apache/tika:4.2.0-full
