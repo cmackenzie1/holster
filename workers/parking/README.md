@@ -67,13 +67,13 @@ as appropriate — Cloudflare uses whichever CA is configured on the zone.
 ### 4. Deploy
 
 ```sh
-bun run deploy
+pnpm run deploy
 ```
 
 Or deploy only this worker:
 
 ```sh
-bun --filter parking deploy
+pnpm --filter parking deploy
 ```
 
 ## Removing a parked domain

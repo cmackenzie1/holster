@@ -1,6 +1,6 @@
 # Holster
 
-A collection of Cloudflare Workers, managed using Bun Workspaces and Turborepo.
+A collection of Cloudflare Workers, managed using pnpm workspaces and Turborepo.
 
 ## Workers
 
@@ -31,11 +31,11 @@ A collection of Cloudflare Workers, managed using Bun Workspaces and Turborepo.
 ## Scripts
 
 ```bash
-bun run check-types  # Type check all packages
-bun run test         # Run tests
-bun run lint         # Lint with Biome
-bun run format       # Format with Biome
-bun run typegen      # Generate worker types
-bun run deploy       # Deploy all workers
-bun run dev          # Start dev servers
+pnpm run check-types  # Type check all packages
+pnpm run test         # Run tests
+pnpm run lint         # Lint with Biome
+pnpm run format       # Format with Biome
+pnpm run typegen      # Generate worker types
+pnpm run deploy       # Deploy all workers
+pnpm run dev          # Start dev servers
 ```

@@ -1,0 +1,30 @@
+packages:
+  - "workers/*"
+  - "packages/*"
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+
+# Keep the versions the previous lockfile resolved; pnpm picked slightly newer
+# patch/minor releases for these within their existing ranges.
+overrides:
+  "@cloudflare/workers-types": 5.20261125.1
+  "@tanstack/react-start": 1.169.7
+  "@tanstack/react-start-rsc": 0.1.68
+  "@tanstack/router-generator": 1.168.0
+  "@tanstack/router-plugin": 1.169.0
+  "@tanstack/start-plugin-core": 1.172.0
+  hono: 4.13.22
+  lucide-react: 1.81.0
+  vitest: 3.2.4
+  "@vitest/expect": 3.2.4
+  "@vitest/mocker": 3.2.4
+  "@vitest/pretty-format": 3.2.4
+  "@vitest/runner": 3.2.4
+  "@vitest/snapshot": 3.2.4
+  "@vitest/spy": 3.2.4
+  "@vitest/utils": 3.2.4
+  "wrangler@^4.83.0": 4.168.0
+  "wrangler@^4.63.0": 4.168.0

@@ -2,42 +2,42 @@
 default:
 	@just --list
 
-# Install dependencies with Bun.
+# Install dependencies with pnpm.
 install:
-	bun install
+	pnpm install
 
 # Format the workspace with Biome.
 fmt:
-	bun run format
+	pnpm run format
 
 # Lint the workspace with Biome.
 lint:
-	bun run lint
+	pnpm run lint
 
 # Run Biome check (lint + format) with autofix.
 check:
-	bun run check
+	pnpm run check
 
 # Type check all packages.
 check-types:
-	bun run check-types
+	pnpm run check-types
 
 # Generate Cloudflare worker types.
 typegen:
-	bun run typegen
+	pnpm run typegen
 
 # Run the test suite.
 test:
-	bun run test
+	pnpm run test
 
 # Build all packages.
 build:
-	bun run build
+	pnpm run build
 
 # Start dev servers.
 dev:
-	bun run dev
+	pnpm run dev
 
 # Deploy all workers.
 deploy:
-	bun run deploy
+	pnpm run deploy
