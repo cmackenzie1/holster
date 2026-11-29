@@ -35,7 +35,7 @@ graph TD
 | **ORM**             | [Drizzle](https://orm.drizzle.team/)                                                                                   |
 | **Storage**         | [Cloudflare R2](https://developers.cloudflare.com/r2/)                                                                 |
 | **Auth**            | [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) (JWT)                           |
-| **Text Extraction** | [Apache Tika](https://tika.apache.org/) 3.2 via [Cloudflare Containers](https://developers.cloudflare.com/containers/) |
+| **Text Extraction** | [Apache Tika](https://tika.apache.org/) 4.2 via [Cloudflare Containers](https://developers.cloudflare.com/containers/) |
 | **AI**              | [Workers AI](https://developers.cloudflare.com/workers-ai/) (`@cf/meta/llama-3.1-8b-instruct`)                         |
 | **Queue**           | [Cloudflare Queues](https://developers.cloudflare.com/queues/)                                                         |
 | **Styling**         | [Tailwind CSS](https://tailwindcss.com/) 4.0                                                                           |
