@@ -28,13 +28,15 @@ dataset = "http_requests"
 ```ts
 import { HTTPAnalytics } from "@mirio/analytics";
 
-interface Env { HTTP_REQUESTS?: AnalyticsEngineDataset }
+interface Env {
+	HTTP_REQUESTS?: AnalyticsEngineDataset;
+}
 
 export default {
-  fetch(request: Request, env: Env) {
-    new HTTPAnalytics(env.HTTP_REQUESTS).observe(request);
-    return new Response("ok");
-  },
+	fetch(request: Request, env: Env) {
+		new HTTPAnalytics(env.HTTP_REQUESTS).observe(request);
+		return new Response("ok");
+	},
 };
 ```
 
@@ -44,7 +46,9 @@ export default {
 import { httpAnalytics } from "@mirio/analytics";
 import { Hono } from "hono";
 
-interface Env { HTTP_REQUESTS?: AnalyticsEngineDataset }
+interface Env {
+	HTTP_REQUESTS?: AnalyticsEngineDataset;
+}
 
 const app = new Hono<{ Bindings: Env }>();
 app.use("*", (c, next) => httpAnalytics(c.env.HTTP_REQUESTS)(c, next));
@@ -61,34 +65,34 @@ authoritative translation.
 
 ### Index
 
-| column  | field    | meaning                                            |
-| ------- | -------- | -------------------------------------------------- |
-| `index1` | hostname | Request hostname, used as the sampling key         |
+| column   | field    | meaning                                    |
+| -------- | -------- | ------------------------------------------ |
+| `index1` | hostname | Request hostname, used as the sampling key |
 
 ### Blobs (strings)
 
-| column   | field             | meaning                                                 |
-| -------- | ----------------- | ------------------------------------------------------- |
-| `blob1`  | `method`          | HTTP method (`GET`, `POST`, ...)                        |
-| `blob2`  | `url`             | Full request URL                                        |
-| `blob3`  | `ip`              | Client IP from `cf-connecting-ip` (IPv4 or IPv6)        |
-| `blob4`  | `user_agent`      | `user-agent` request header                             |
-| `blob5`  | `referer`         | `referer` request header                                |
-| `blob6`  | `http_protocol`   | `HTTP/1.1`, `HTTP/2`, `HTTP/3`                          |
-| `blob7`  | `country`         | ISO-3166 alpha-2 code (`XX` = unknown, `T1` = Tor)      |
-| `blob8`  | `colo`            | Cloudflare data center IATA code (`SJC`, `YYZ`, ...)    |
-| `blob9`  | `as_organization` | Client ASN organization name (`Comcast Cable`, ...)     |
+| column   | field             | meaning                                                   |
+| -------- | ----------------- | --------------------------------------------------------- |
+| `blob1`  | `method`          | HTTP method (`GET`, `POST`, ...)                          |
+| `blob2`  | `url`             | Full request URL                                          |
+| `blob3`  | `ip`              | Client IP from `cf-connecting-ip` (IPv4 or IPv6)          |
+| `blob4`  | `user_agent`      | `user-agent` request header                               |
+| `blob5`  | `referer`         | `referer` request header                                  |
+| `blob6`  | `http_protocol`   | `HTTP/1.1`, `HTTP/2`, `HTTP/3`                            |
+| `blob7`  | `country`         | ISO-3166 alpha-2 code (`XX` = unknown, `T1` = Tor)        |
+| `blob8`  | `colo`            | Cloudflare data center IATA code (`SJC`, `YYZ`, ...)      |
+| `blob9`  | `as_organization` | Client ASN organization name (`Comcast Cable`, ...)       |
 | `blob10` | `tls_version`     | TLS version (`TLSv1.2`, `TLSv1.3`, `none` for plain HTTP) |
 
 ### Doubles (numbers)
 
-| column    | field         | meaning                                                         |
-| --------- | ------------- | --------------------------------------------------------------- |
-| `double1` | `status`      | HTTP response status. `0` when response was not captured.       |
-| `double2` | `duration_ms` | Handler duration in milliseconds. `0` when not captured.        |
-| `double3` | `asn`         | Client autonomous system number                                 |
-| `double4` | `latitude`    | Approximate client latitude                                     |
-| `double5` | `longitude`   | Approximate client longitude                                    |
+| column    | field         | meaning                                                   |
+| --------- | ------------- | --------------------------------------------------------- |
+| `double1` | `status`      | HTTP response status. `0` when response was not captured. |
+| `double2` | `duration_ms` | Handler duration in milliseconds. `0` when not captured.  |
+| `double3` | `asn`         | Client autonomous system number                           |
+| `double4` | `latitude`    | Approximate client latitude                               |
+| `double5` | `longitude`   | Approximate client longitude                              |
 
 Missing strings are written as `""`, missing numerics as `0`. To filter out
 `observe()`-captured rows (which have no response data), use `double1 > 0`.

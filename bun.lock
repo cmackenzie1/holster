@@ -21,10 +21,10 @@
         "@cloudflare/vitest-pool-workers": "^0.12.10",
         "@cloudflare/workers-types": "^4.20260207.0",
         "@holster/typescript-config": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
       "peerDependencies": {
         "hono": "^4",
@@ -42,7 +42,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "packages/html": {
@@ -62,7 +62,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -70,7 +70,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/dns": {
@@ -78,7 +78,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -86,7 +86,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/echo": {
@@ -94,7 +94,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -102,7 +102,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/gradient": {
@@ -110,7 +110,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -118,14 +118,14 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.63.0",
       },
     },
     "workers/hash": {
       "name": "hash",
       "version": "0.0.0",
       "dependencies": {
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -133,7 +133,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/hello-world": {
@@ -148,7 +148,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/ip": {
@@ -156,7 +156,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -164,7 +164,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/jwt": {
@@ -172,7 +172,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -180,49 +180,49 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/paperless": {
       "name": "paperless",
       "dependencies": {
-        "@cloudflare/containers": "0.3.7",
-        "@cloudflare/vite-plugin": "1.70.2",
-        "@tailwindcss/vite": "4.3.5",
-        "@tanstack/react-devtools": "0.10.15",
-        "@tanstack/react-router": "1.170.46",
-        "@tanstack/react-router-devtools": "1.167.4",
-        "@tanstack/react-router-ssr-query": "1.167.3",
-        "@tanstack/react-start": "1.169.7",
+        "@cloudflare/containers": "^0.3.2",
+        "@cloudflare/vite-plugin": "^1.32.3",
+        "@tailwindcss/vite": "^4.2.2",
+        "@tanstack/react-devtools": "^0.10.2",
+        "@tanstack/react-router": "^1.168.23",
+        "@tanstack/react-router-devtools": "^1.166.13",
+        "@tanstack/react-router-ssr-query": "^1.166.11",
+        "@tanstack/react-start": "^1.167.42",
         "@tanstack/react-table": "^8.21.3",
-        "@tanstack/router-plugin": "1.169.0",
-        "drizzle-orm": "0.45.4",
-        "lucide-react": "1.81.0",
-        "pdfjs-dist": "6.5.438",
+        "@tanstack/router-plugin": "^1.167.22",
+        "drizzle-orm": "^0.45.2",
+        "lucide-react": "^1.8.0",
+        "pdfjs-dist": "^6.0.227",
         "postal-mime": "^2.7.4",
         "postgres": "^3.4.9",
-        "react": "19.3.1",
-        "react-dom": "19.3.1",
-        "tailwindcss": "4.3.5",
+        "react": "^19.2.5",
+        "react-dom": "^19.2.5",
+        "tailwindcss": "^4.2.2",
         "vite-tsconfig-paths": "^6.1.1",
-        "zod": "4.6.7",
+        "zod": "^4.3.6",
       },
       "devDependencies": {
         "@tanstack/devtools-vite": "^0.8.7",
-        "@testing-library/dom": "10.4.2",
-        "@testing-library/react": "16.3.3",
+        "@testing-library/dom": "^10.4.0",
+        "@testing-library/react": "^16.2.0",
         "@types/node": "^25.6.0",
-        "@types/react": "19.3.3",
-        "@types/react-dom": "19.3.0",
-        "@vitejs/plugin-react": "6.3.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.0",
+        "@vitejs/plugin-react": "^6.0.1",
         "dotenv": "^17.4.2",
-        "drizzle-kit": "0.31.11",
+        "drizzle-kit": "^0.31.10",
         "jsdom": "^29.0.2",
         "typescript": "^6.0.3",
-        "vite": "8.4.0",
+        "vite": "^8.0.8",
         "vitest": "~3.2.4",
         "web-vitals": "^5.2.0",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/parking": {
@@ -230,7 +230,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@mirio/analytics": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -238,7 +238,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/rand": {
@@ -246,9 +246,9 @@
       "version": "0.0.0",
       "dependencies": {
         "@holster/html": "workspace:*",
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
         "ulidx": "^2.4.1",
-        "uuid": "14.0.3",
+        "uuid": "^14.0.0",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -256,14 +256,14 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/rdap": {
       "name": "rdap",
       "version": "0.0.0",
       "dependencies": {
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -271,14 +271,14 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
     "workers/stocks": {
       "name": "stocks",
       "version": "0.0.0",
       "dependencies": {
-        "hono": "4.13.22",
+        "hono": "^4.12.14",
       },
       "devDependencies": {
         "@cloudflare/vitest-pool-workers": "^0.12.10",
@@ -286,7 +286,7 @@
         "@holster/typescript-config": "workspace:*",
         "typescript": "^6.0.3",
         "vitest": "~3.2.4",
-        "wrangler": "4.168.0",
+        "wrangler": "^4.83.0",
       },
     },
   },

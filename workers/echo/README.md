@@ -33,9 +33,9 @@ curl -X DELETE https://echo.mirio.dev/
 
 ## Body Handling
 
-| Content-Type | Encoding | Output |
-| --- | --- | --- |
-| `application/json` | `json` | Parsed JSON object |
-| `text/*` | `text` | Raw text string |
-| `application/x-www-form-urlencoded` | `form` | Parsed key-value object |
-| Everything else | `base64` | Base64-encoded string |
+| Content-Type                        | Encoding | Output                  |
+| ----------------------------------- | -------- | ----------------------- |
+| `application/json`                  | `json`   | Parsed JSON object      |
+| `text/*`                            | `text`   | Raw text string         |
+| `application/x-www-form-urlencoded` | `form`   | Parsed key-value object |
+| Everything else                     | `base64` | Base64-encoded string   |

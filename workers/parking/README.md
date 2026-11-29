@@ -49,13 +49,13 @@ A parked domain with default DNS can be used to spoof email and for
 subdomain takeovers. Before the first deploy, publish these records on the
 new zone:
 
-| Name              | Type  | Value                                                        | Purpose                                           |
-| ----------------- | ----- | ------------------------------------------------------------ | ------------------------------------------------- |
-| `@`               | MX    | `0 .`                                                        | Null MX — RFC 7505, explicitly refuses all mail   |
-| `@`               | TXT   | `v=spf1 -all`                                                | SPF hard-fail for any sender claiming this domain |
-| `_dmarc`          | TXT   | `v=DMARC1; p=reject; rua=mailto:domains@mirio.dev`           | DMARC reject for all unaligned mail               |
-| `*._domainkey`    | TXT   | `v=DKIM1; p=`                                                | Null DKIM — invalidates every selector            |
-| `@`               | CAA   | `0 issue ";"`                                                | No CA is authorized to issue certs for this name  |
+| Name           | Type | Value                                              | Purpose                                           |
+| -------------- | ---- | -------------------------------------------------- | ------------------------------------------------- |
+| `@`            | MX   | `0 .`                                              | Null MX — RFC 7505, explicitly refuses all mail   |
+| `@`            | TXT  | `v=spf1 -all`                                      | SPF hard-fail for any sender claiming this domain |
+| `_dmarc`       | TXT  | `v=DMARC1; p=reject; rua=mailto:domains@mirio.dev` | DMARC reject for all unaligned mail               |
+| `*._domainkey` | TXT  | `v=DKIM1; p=`                                      | Null DKIM — invalidates every selector            |
+| `@`            | CAA  | `0 issue ";"`                                      | No CA is authorized to issue certs for this name  |
 
 Once these are in place, the only thing the domain publishes is: "don't send
 mail as me, don't issue certs for me, and there's a parked page at /".
@@ -83,11 +83,11 @@ hardening records if the domain is going into real use, and redeploy.
 
 ## Content negotiation
 
-| Accept / query              | Response                         |
-| --------------------------- | -------------------------------- |
+| Accept / query                      | Response                 |
+| ----------------------------------- | ------------------------ |
 | `application/json` / `?format=json` | JSON status payload      |
-| `text/html`                 | Minimal HTML parked page         |
-| *(default)*                 | Plain-text parked notice         |
+| `text/html`                         | Minimal HTML parked page |
+| _(default)_                         | Plain-text parked notice |
 
 ## Agent / LLM endpoints
 
@@ -95,13 +95,13 @@ The JSON payload (from `/?format=json` or `/.well-known/parked`) is:
 
 ```json
 {
-  "status": "parked",
-  "domain": "example.com",
-  "contact": {
-    "email": "domains@mirio.dev",
-    "inquiry_email": "domains+example.com@mirio.dev",
-    "mailto": "mailto:domains+example.com@mirio.dev?subject=Inquiry%20about%20example.com"
-  }
+	"status": "parked",
+	"domain": "example.com",
+	"contact": {
+		"email": "domains@mirio.dev",
+		"inquiry_email": "domains+example.com@mirio.dev",
+		"mailto": "mailto:domains+example.com@mirio.dev?subject=Inquiry%20about%20example.com"
+	}
 }
 ```
 

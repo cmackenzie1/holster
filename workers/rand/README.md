@@ -26,12 +26,12 @@ curl https://rand.mirio.dev/
 
 ## Endpoints
 
-| Path | Description | Options |
-| --- | --- | --- |
-| `/` | List available endpoints | |
-| `/uuid` | Random UUID v4 | `?n=`, `?count=`, `?limit=` (max 1000) |
-| `/uuidv7` | Time-sortable UUID v7 | `?n=`, `?count=`, `?limit=` (max 1000) |
-| `/ulid` | ULID | `?n=`, `?count=`, `?limit=` (max 1000) |
+| Path      | Description              | Options                                |
+| --------- | ------------------------ | -------------------------------------- |
+| `/`       | List available endpoints |                                        |
+| `/uuid`   | Random UUID v4           | `?n=`, `?count=`, `?limit=` (max 1000) |
+| `/uuidv7` | Time-sortable UUID v7    | `?n=`, `?count=`, `?limit=` (max 1000) |
+| `/ulid`   | ULID                     | `?n=`, `?count=`, `?limit=` (max 1000) |
 
 ## Content Negotiation
 

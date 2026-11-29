@@ -21,4 +21,3 @@ last_updated=2024-04-12T02:50:28Z
 name_servers=NS1.GOOGLE.COM,NS2.GOOGLE.COM,NS3.GOOGLE.COM,NS4.GOOGLE.COM
 status=client delete prohibited,client transfer prohibited,client update prohibited,server delete prohibited,server transfer prohibited,server update prohibited
 ```
-

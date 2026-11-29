@@ -1,10 +1,11 @@
 ---
+
 name: logging-best-practices
 description: Logging best practices focused on wide events (canonical log lines) for powerful debugging and analytics
 license: MIT
 metadata:
-  author: boristane
-  version: "1.0.0"
+author: boristane
+version: "1.0.0"
 ---
 
 # Logging Best Practices Skill
@@ -18,6 +19,7 @@ This skill provides guidelines for implementing effective logging in application
 ## When to Apply
 
 Apply these guidelines when:
+
 - Writing or reviewing logging code
 - Adding console.log, logger.info, or similar
 - Designing logging strategy for new services
@@ -97,18 +99,21 @@ Use middleware to handle wide event infrastructure (timing, status, environment,
 ## Guidelines
 
 ### Wide Events (`rules/wide-events.md`)
+
 - Emit one wide event per service hop
 - Include all relevant context
 - Connect events with request ID
 - Emit at request completion in finally block
 
 ### Context (`rules/context.md`)
+
 - Support high cardinality fields (user_id, request_id)
 - Include high dimensionality (many fields)
 - Always include business context
 - Always include environment characteristics (commit_hash, version, region)
 
 ### Structure (`rules/structure.md`)
+
 - Use a single logger throughout the codebase
 - Use middleware for consistent wide events
 - Use JSON format
@@ -117,11 +122,13 @@ Use middleware to handle wide event infrastructure (timing, status, environment,
 - Never log unstructured strings
 
 ### Common Pitfalls (`rules/pitfalls.md`)
+
 - Avoid multiple log lines per request
 - Design for unknown unknowns
 - Always propagate request IDs across services
 
 References:
+
 - [Logging Sucks](https://loggingsucks.com)
 - [Observability Wide Events 101](https://boristane.com/blog/observability-wide-events-101/)
 - [Stripe - Canonical Log Lines](https://stripe.com/blog/canonical-log-lines)
