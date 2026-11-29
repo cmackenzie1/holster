@@ -1,7 +1,7 @@
 {
 	"name": "root",
 	"private": true,
-	"packageManager": "bun@1.4.5",
+	"packageManager": "pnpm@12.24.0",
 	"scripts": {
 		"build": "turbo run build",
 		"check-types": "turbo run check-types",
@@ -22,9 +22,5 @@
 		"turbo": "2.11.13",
 		"typescript": "7.0.2",
 		"vitest": "~3.2.4"
-	},
-	"workspaces": [
-		"workers/*",
-		"packages/*"
-	]
+	}
 }

@@ -18,7 +18,7 @@ WORKERS=(
 
 for worker in "${WORKERS[@]}"; do
   echo "==> Deploying $worker"
-  bun run --filter "$worker" deploy
+  pnpm --filter "$worker" run deploy
   echo ""
 done
 
