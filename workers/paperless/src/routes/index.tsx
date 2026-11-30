@@ -6,11 +6,13 @@ import {
 } from "@tanstack/react-router";
 import { createMiddleware, createServerFn } from "@tanstack/react-start";
 import {
+	columnVisibilityFeature,
 	createColumnHelper,
 	flexRender,
-	getCoreRowModel,
+	rowSelectionFeature,
 	type RowSelectionState,
-	useReactTable,
+	tableFeatures,
+	useTable,
 } from "@tanstack/react-table";
 import {
 	AlertCircle,
@@ -68,7 +70,11 @@ interface DocumentRow {
 	tags: Array<{ id: bigint; name: string; color: string | null }>;
 }
 
-const columnHelper = createColumnHelper<DocumentRow>();
+const features = tableFeatures({
+	columnVisibilityFeature,
+	rowSelectionFeature,
+});
+const columnHelper = createColumnHelper<typeof features, DocumentRow>();
 
 const filterMiddleware = createMiddleware({ type: "function" })
 	.inputValidator(
@@ -525,12 +531,14 @@ function Dashboard() {
 		[],
 	);
 
-	const table = useReactTable({
+	const table = useTable({
+		features,
 		data: documents,
-		columns,
+		// v9's column helper `columns` wrapper only preserves each column's
+		// value type; it is a no-op at runtime.
+		columns: columnHelper.columns(columns),
 		state: { rowSelection },
 		onRowSelectionChange: setRowSelection,
-		getCoreRowModel: getCoreRowModel(),
 		getRowId: (row) => row.id,
 	});
 
