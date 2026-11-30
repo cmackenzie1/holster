@@ -18,17 +18,9 @@ overrides:
   "@tanstack/start-plugin-core": 1.172.0
   hono: 4.13.23
   lucide-react: 1.81.0
-  # Dev-only transitive deps pulled in by miniflare 4 (via
-  # @cloudflare/vitest-pool-workers); keep them on patched releases.
+  # Dev-only transitive deps pulled in by miniflare (via
+  # @cloudflare/vitest-plugin); keep them on patched releases.
   "miniflare>undici": 7.30.2
   "miniflare>ws": 8.21.0
-  vitest: 3.2.4
-  "@vitest/expect": 3.2.4
-  "@vitest/mocker": 3.2.4
-  "@vitest/pretty-format": 3.2.4
-  "@vitest/runner": 3.2.4
-  "@vitest/snapshot": 3.2.4
-  "@vitest/spy": 3.2.4
-  "@vitest/utils": 3.2.4
   "wrangler@^4.83.0": 4.168.0
   "wrangler@^4.63.0": 4.168.0
