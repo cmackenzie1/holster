@@ -182,14 +182,16 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@cloudflare/workers-types': 5.20261125.1
+  '@cloudflare/workers-types': 5.20261127.1
   '@tanstack/react-start': 1.169.7
   '@tanstack/react-start-rsc': 0.1.68
   '@tanstack/router-generator': 1.168.0
   '@tanstack/router-plugin': 1.169.0
   '@tanstack/start-plugin-core': 1.172.0
-  hono: 4.13.22
+  hono: 4.13.23
   lucide-react: 1.81.0
+  miniflare>undici: 7.30.2
+  miniflare>ws: 8.21.0
   vitest: 3.2.4
   '@vitest/expect': 3.2.4
   '@vitest/mocker': 3.2.4
@@ -210,10 +212,10 @@ importers:
         version: 2.6.9
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -231,16 +233,16 @@ importers:
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../typescript-config
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -249,16 +251,16 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   packages/condition:
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../typescript-config
@@ -270,7 +272,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   packages/html:
     devDependencies:
@@ -289,15 +291,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -309,7 +311,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/dns:
     dependencies:
@@ -317,15 +319,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -337,7 +339,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/echo:
     dependencies:
@@ -345,15 +347,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -365,7 +367,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/gradient:
     dependencies:
@@ -373,15 +375,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -393,20 +395,20 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/hash:
     dependencies:
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -418,7 +420,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/hello-world:
     dependencies:
@@ -428,10 +430,10 @@ importers:
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -443,7 +445,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/ip:
     dependencies:
@@ -451,15 +453,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -471,7 +473,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/jwt:
     dependencies:
@@ -479,15 +481,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -499,7 +501,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/paperless:
     dependencies:
@@ -508,7 +510,7 @@ importers:
         version: 0.3.7
       '@cloudflare/vite-plugin':
         specifier: ^1.32.3
-        version: 1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(workerd@1.20261123.1)(wrangler@4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)))
+        version: 1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(workerd@1.20261123.1)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)))
       '@tailwindcss/vite':
         specifier: ^4.2.2
         version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
@@ -535,7 +537,7 @@ importers:
         version: 1.169.0(@tanstack/react-router@1.170.46(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.9)(supports-color@10.2.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
       drizzle-orm:
         specifier: ^0.45.2
-        version: 0.45.4(@cloudflare/workers-types@5.20261125.1)(postgres@4.1.1)
+        version: 0.45.4(@cloudflare/workers-types@5.20261127.1)(postgres@4.1.1)
       lucide-react:
         specifier: 1.81.0
         version: 1.81.0(@types/react@19.3.3)(react@19.3.1)
@@ -608,7 +610,7 @@ importers:
         version: 6.2.3
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/parking:
     dependencies:
@@ -616,15 +618,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/analytics
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -636,7 +638,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/rand:
     dependencies:
@@ -644,8 +646,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/html
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
       ulidx:
         specifier: ^2.4.1
         version: 2.4.1
@@ -655,10 +657,10 @@ importers:
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -670,20 +672,20 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/rdap:
     dependencies:
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -695,20 +697,20 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
   workers/stocks:
     dependencies:
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.10
-        version: 0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       '@cloudflare/workers-types':
-        specifier: 5.20261125.1
-        version: 5.20261125.1
+        specifier: 5.20261127.1
+        version: 5.20261127.1
       '@holster/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
@@ -720,7 +722,7 @@ importers:
         version: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
       wrangler:
         specifier: 4.168.0
-        version: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+        version: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
 
 packages:
 
@@ -954,8 +956,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@5.20261125.1':
-    resolution: {integrity: sha512-FBFIY/srJZZtZjxyH56AerZ0ZDbhr6Ifa5O707q0f7YzHmzqd+2zD3vG6d8cAcSDL/heJvsP7eEAsYRLFd7jpw==}
+  '@cloudflare/workers-types@5.20261127.1':
+    resolution: {integrity: sha512-G0vZByiP+V6JvPdyf1d7kPYow3yOk4vZV0PRiFhBeRjVjCT1uVJurKTpJca2WVTnb2TsicHdpC3KeHhwSciIlg==}
 
   '@cloudflare/workers-utils@0.57.0':
     resolution: {integrity: sha512-6NulTDuddhxZUvCmDeyIVtn54Wo0rTV58YztF46V8NKBpH+PISm3aiudkCn0vLlRWeyYReNu5XmdE7hyvTwoLg==}
@@ -3176,7 +3178,7 @@ packages:
     resolution: {integrity: sha512-NiM1YZpJ2UxyeE67DpDDZ+Tsw4YLX3trSlkNT7Tm9eKoUNb1LvaAaQzXgYQsWs+AQ9TUmmwMmBOCXuqqxUWKKQ==}
     peerDependencies:
       '@aws-sdk/client-rds-data': '>=3'
-      '@cloudflare/workers-types': 5.20261125.1
+      '@cloudflare/workers-types': 5.20261127.1
       '@electric-sql/pglite': '>=0.2.0'
       '@libsql/client': '>=0.10.0'
       '@libsql/client-wasm': '>=0.10.0'
@@ -3415,8 +3417,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.22:
-    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   html-encoding-sniffer@7.0.0:
@@ -3903,10 +3905,6 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@7.18.2:
-    resolution: {integrity: sha512-y+8YjDFzWdQlSE9N5nzKMT3g4a5UBX1HKowfdXh0uvAnTaqqwqB92Jt4UXBAeKekDs5IaDKyJFR4X1gYVCgXcw==}
-    engines: {node: '>=20.18.1'}
-
   undici@7.30.2:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
@@ -4150,21 +4148,9 @@ packages:
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
-      '@cloudflare/workers-types': 5.20261125.1
+      '@cloudflare/workers-types': 5.20261127.1
     peerDependenciesMeta:
       '@cloudflare/workers-types':
-        optional: true
-
-  ws@8.18.0:
-    resolution: {integrity: sha512-8VbfWfHLbbwu3+N6OKsOMpBdT4kXPDDB9cJk2bJ6mh9ucxdlnNvH1e+roYkKmN9Nxw2yjz7VzeO9oOz2zJ04Pw==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
         optional: true
 
   ws@8.21.0:
@@ -4383,13 +4369,13 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261123.1
 
-  '@cloudflare/vite-plugin@1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(workerd@1.20261123.1)(wrangler@4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)))':
+  '@cloudflare/vite-plugin@1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(workerd@1.20261123.1)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)))':
     dependencies:
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261123.1)
       miniflare: 5.20261123.1-beta(@types/node@26.6.11)
       unenv: 2.0.0-rc.24
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
-      wrangler: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+      wrangler: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
       ws: 8.22.0
     transitivePeerDependencies:
       - '@types/node'
@@ -4398,7 +4384,7 @@ snapshots:
       - utf-8-validate
       - workerd
 
-  '@cloudflare/vitest-pool-workers@0.12.21(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))':
+  '@cloudflare/vitest-pool-workers@0.12.21(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(@vitest/runner@3.2.4)(@vitest/snapshot@3.2.4)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))':
     dependencies:
       '@vitest/runner': 3.2.4
       '@vitest/snapshot': 3.2.4
@@ -4406,7 +4392,7 @@ snapshots:
       esbuild: 0.27.3
       miniflare: 4.20260310.0
       vitest: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)
-      wrangler: 4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
+      wrangler: 4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@types/node'
@@ -4445,7 +4431,7 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261123.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261125.1': {}
+  '@cloudflare/workers-types@5.20261127.1': {}
 
   '@cloudflare/workers-utils@0.57.0(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15))':
     dependencies:
@@ -6042,9 +6028,9 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.23.15
 
-  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261125.1)(postgres@4.1.1):
+  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261127.1)(postgres@4.1.1):
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261125.1
+      '@cloudflare/workers-types': 5.20261127.1
       postgres: 4.1.1
 
   dunder-proto@1.0.1:
@@ -6275,7 +6261,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.22: {}
+  hono@4.13.23: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
@@ -6435,9 +6421,9 @@ snapshots:
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.34.5
-      undici: 7.18.2
+      undici: 7.30.2
       workerd: 1.20260310.1
-      ws: 8.18.0
+      ws: 8.21.0
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - bufferutil
@@ -6805,8 +6791,6 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@7.18.2: {}
-
   undici@7.30.2: {}
 
   undici@8.14.0: {}
@@ -6996,7 +6980,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261123.1
       '@cloudflare/workerd-windows-64': 1.20261123.1
 
-  wrangler@4.168.0(@cloudflare/workers-types@5.20261125.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)):
+  wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(@types/node@26.6.11)(vitest@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(jsdom@31.0.1(@napi-rs/canvas@1.2.1))(lightningcss@1.33.0)(supports-color@10.2.2)(tsx@4.23.15)):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261123.1)
@@ -7012,7 +6996,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261123.1
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261125.1
+      '@cloudflare/workers-types': 5.20261127.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'
@@ -7021,8 +7005,6 @@ snapshots:
       - kerberos
       - utf-8-validate
       - vitest
-
-  ws@8.18.0: {}
 
   ws@8.21.0: {}
 
