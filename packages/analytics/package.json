@@ -17,12 +17,12 @@
 		}
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.12.10",
+		"@cloudflare/vitest-plugin": "^1.9.2",
 		"@cloudflare/workers-types": "^5.20261125.1",
 		"@holster/typescript-config": "workspace:*",
 		"hono": "^4.12.14",
 		"typescript": "^7.0.2",
-		"vitest": "~3.2.4",
+		"vitest": "~5.1.2",
 		"wrangler": "^4.83.0"
 	}
 }
