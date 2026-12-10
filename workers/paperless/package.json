@@ -18,7 +18,7 @@
 	},
 	"dependencies": {
 		"@cloudflare/containers": "^0.3.2",
-		"@cloudflare/vite-plugin": "^1.32.3",
+		"@cloudflare/vite-plugin": "^1.72.0",
 		"@tailwindcss/vite": "^4.2.2",
 		"@tanstack/react-devtools": "^0.10.2",
 		"@tanstack/react-router": "^1.168.23",
@@ -28,10 +28,10 @@
 		"@tanstack/react-table": "^9.3.1",
 		"@tanstack/router-plugin": "^1.167.22",
 		"drizzle-orm": "^0.45.2",
-		"lucide-react": "^1.8.0",
+		"lucide-react": "^1.87.0",
 		"pdfjs-dist": "^6.0.227",
 		"postal-mime": "^4.2.1",
-		"postgres": "^4.1.1",
+		"postgres": "^4.2.0",
 		"react": "^19.2.5",
 		"react-dom": "^19.2.5",
 		"tailwindcss": "^4.2.2",
@@ -45,14 +45,14 @@
 		"@types/node": "^26.6.11",
 		"@types/react": "^19.2.14",
 		"@types/react-dom": "^19.2.0",
-		"@vitejs/plugin-react": "^6.0.1",
+		"@vitejs/plugin-react": "^6.3.1",
 		"dotenv": "^18.0.10",
 		"drizzle-kit": "^0.31.10",
 		"jsdom": "^31.0.1",
 		"typescript": "^7.0.2",
-		"vite": "^8.0.8",
+		"vite": "^8.4.1",
 		"vitest": "~5.1.2",
 		"web-vitals": "^6.2.3",
-		"wrangler": "^4.83.0"
+		"wrangler": "^4.171.0"
 	}
 }

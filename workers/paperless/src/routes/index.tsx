@@ -9,8 +9,8 @@ import {
 	columnVisibilityFeature,
 	createColumnHelper,
 	flexRender,
-	rowSelectionFeature,
 	type RowSelectionState,
+	rowSelectionFeature,
 	tableFeatures,
 	useTable,
 } from "@tanstack/react-table";
