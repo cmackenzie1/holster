@@ -20,7 +20,7 @@
 	},
 	"dependencies": {
 		"@holster/html": "workspace:*",
-		"hono": "^4.12.14",
+		"hono": "^5.0.1",
 		"ulidx": "^2.4.1",
 		"uuid": "^14.0.0"
 	}

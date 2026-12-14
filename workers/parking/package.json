@@ -12,7 +12,7 @@
 	},
 	"dependencies": {
 		"@mirio/analytics": "workspace:*",
-		"hono": "^4.12.14"
+		"hono": "^5.0.1"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-plugin": "^1.10.3",
