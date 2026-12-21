@@ -9,53 +9,43 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TrashRouteImport } from './routes/trash'
-import { Route as TagsRouteImport } from './routes/tags'
-import { Route as CorrespondentsRouteImport } from './routes/correspondents'
-import { Route as CategoriesRouteImport } from './routes/categories'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as DocumentsIdRouteImport } from './routes/documents.$id'
-import { Route as ApiUploadRouteImport } from './routes/api.upload'
-import { Route as ApiTrashRouteImport } from './routes/api.trash'
-import { Route as ApiTagsRouteImport } from './routes/api.tags'
-import { Route as ApiCorrespondentsRouteImport } from './routes/api.correspondents'
+import { Route as CategoriesRouteImport } from './routes/categories'
+import { Route as CorrespondentsRouteImport } from './routes/correspondents'
+import { Route as TagsRouteImport } from './routes/tags'
+import { Route as TrashRouteImport } from './routes/trash'
 import { Route as ApiCategoriesRouteImport } from './routes/api.categories'
-import { Route as DemoStartServerFuncsRouteImport } from './routes/demo/start.server-funcs'
-import { Route as DemoStartApiRequestRouteImport } from './routes/demo/start.api-request'
-import { Route as DemoApiNamesRouteImport } from './routes/demo/api.names'
-import { Route as ApiTrashIdRouteImport } from './routes/api.trash.$id'
-import { Route as ApiTagsIdRouteImport } from './routes/api.tags.$id'
-import { Route as ApiFilesKeyRouteImport } from './routes/api.files.$key'
-import { Route as ApiDocumentsIdRouteImport } from './routes/api.documents.$id'
-import { Route as ApiCorrespondentsIdRouteImport } from './routes/api.correspondents.$id'
+import { Route as ApiCorrespondentsRouteImport } from './routes/api.correspondents'
+import { Route as ApiTagsRouteImport } from './routes/api.tags'
+import { Route as ApiTrashRouteImport } from './routes/api.trash'
+import { Route as ApiUploadRouteImport } from './routes/api.upload'
+import { Route as DocumentsIdRouteImport } from './routes/documents.$id'
 import { Route as ApiCategoriesIdRouteImport } from './routes/api.categories.$id'
-import { Route as DemoStartSsrIndexRouteImport } from './routes/demo/start.ssr.index'
-import { Route as DemoStartSsrSpaModeRouteImport } from './routes/demo/start.ssr.spa-mode'
-import { Route as DemoStartSsrFullSsrRouteImport } from './routes/demo/start.ssr.full-ssr'
-import { Route as DemoStartSsrDataOnlyRouteImport } from './routes/demo/start.ssr.data-only'
-import { Route as ApiDocumentsIdTagsRouteImport } from './routes/api.documents.$id.tags'
-import { Route as ApiDocumentsIdSuggestionsRouteImport } from './routes/api.documents.$id.suggestions'
-import { Route as ApiDocumentsIdProcessRouteImport } from './routes/api.documents.$id.process'
-import { Route as ApiDocumentsIdCorrespondentRouteImport } from './routes/api.documents.$id.correspondent'
-import { Route as ApiDocumentsIdCommentsRouteImport } from './routes/api.documents.$id.comments'
+import { Route as ApiCorrespondentsIdRouteImport } from './routes/api.correspondents.$id'
+import { Route as ApiDocumentsIdRouteImport } from './routes/api.documents.$id'
+import { Route as ApiFilesKeyRouteImport } from './routes/api.files.$key'
+import { Route as ApiTagsIdRouteImport } from './routes/api.tags.$id'
+import { Route as ApiTrashIdRouteImport } from './routes/api.trash.$id'
+import { Route as DemoApiNamesRouteImport } from './routes/demo/api.names'
+import { Route as DemoStartApiRequestRouteImport } from './routes/demo/start.api-request'
+import { Route as DemoStartServerFuncsRouteImport } from './routes/demo/start.server-funcs'
 import { Route as ApiDocumentsIdCategoryRouteImport } from './routes/api.documents.$id.category'
+import { Route as ApiDocumentsIdCommentsRouteImport } from './routes/api.documents.$id.comments'
+import { Route as ApiDocumentsIdCorrespondentRouteImport } from './routes/api.documents.$id.correspondent'
+import { Route as ApiDocumentsIdProcessRouteImport } from './routes/api.documents.$id.process'
+import { Route as ApiDocumentsIdSuggestionsRouteImport } from './routes/api.documents.$id.suggestions'
+import { Route as ApiDocumentsIdTagsRouteImport } from './routes/api.documents.$id.tags'
+import { Route as DemoStartSsrIndexRouteImport } from './routes/demo/start.ssr.index'
+import { Route as DemoStartSsrDataOnlyRouteImport } from './routes/demo/start.ssr.data-only'
+import { Route as DemoStartSsrFullSsrRouteImport } from './routes/demo/start.ssr.full-ssr'
+import { Route as DemoStartSsrSpaModeRouteImport } from './routes/demo/start.ssr.spa-mode'
 import { Route as ApiDocumentsIdCommentsCommentIdRouteImport } from './routes/api.documents.$id.comments.$commentId'
-import { Route as ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport } from './routes/api.documents.$id.suggestions.$suggestionId.dismiss'
 import { Route as ApiDocumentsIdSuggestionsSuggestionIdAcceptRouteImport } from './routes/api.documents.$id.suggestions.$suggestionId.accept'
+import { Route as ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport } from './routes/api.documents.$id.suggestions.$suggestionId.dismiss'
 
-const TrashRoute = TrashRouteImport.update({
-  id: '/trash',
-  path: '/trash',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TagsRoute = TagsRouteImport.update({
-  id: '/tags',
-  path: '/tags',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CorrespondentsRoute = CorrespondentsRouteImport.update({
-  id: '/correspondents',
-  path: '/correspondents',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CategoriesRoute = CategoriesRouteImport.update({
@@ -63,34 +53,19 @@ const CategoriesRoute = CategoriesRouteImport.update({
   path: '/categories',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const CorrespondentsRoute = CorrespondentsRouteImport.update({
+  id: '/correspondents',
+  path: '/correspondents',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DocumentsIdRoute = DocumentsIdRouteImport.update({
-  id: '/documents/$id',
-  path: '/documents/$id',
+const TagsRoute = TagsRouteImport.update({
+  id: '/tags',
+  path: '/tags',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiUploadRoute = ApiUploadRouteImport.update({
-  id: '/api/upload',
-  path: '/api/upload',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiTrashRoute = ApiTrashRouteImport.update({
-  id: '/api/trash',
-  path: '/api/trash',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiTagsRoute = ApiTagsRouteImport.update({
-  id: '/api/tags',
-  path: '/api/tags',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiCorrespondentsRoute = ApiCorrespondentsRouteImport.update({
-  id: '/api/correspondents',
-  path: '/api/correspondents',
+const TrashRoute = TrashRouteImport.update({
+  id: '/trash',
+  path: '/trash',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiCategoriesRoute = ApiCategoriesRouteImport.update({
@@ -98,9 +73,64 @@ const ApiCategoriesRoute = ApiCategoriesRouteImport.update({
   path: '/api/categories',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoStartServerFuncsRoute = DemoStartServerFuncsRouteImport.update({
-  id: '/demo/start/server-funcs',
-  path: '/demo/start/server-funcs',
+const ApiCorrespondentsRoute = ApiCorrespondentsRouteImport.update({
+  id: '/api/correspondents',
+  path: '/api/correspondents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTagsRoute = ApiTagsRouteImport.update({
+  id: '/api/tags',
+  path: '/api/tags',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTrashRoute = ApiTrashRouteImport.update({
+  id: '/api/trash',
+  path: '/api/trash',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiUploadRoute = ApiUploadRouteImport.update({
+  id: '/api/upload',
+  path: '/api/upload',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocumentsIdRoute = DocumentsIdRouteImport.update({
+  id: '/documents/$id',
+  path: '/documents/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiCategoriesIdRoute = ApiCategoriesIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiCategoriesRoute,
+} as any)
+const ApiCorrespondentsIdRoute = ApiCorrespondentsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiCorrespondentsRoute,
+} as any)
+const ApiDocumentsIdRoute = ApiDocumentsIdRouteImport.update({
+  id: '/api/documents/$id',
+  path: '/api/documents/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiFilesKeyRoute = ApiFilesKeyRouteImport.update({
+  id: '/api/files/$key',
+  path: '/api/files/$key',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTagsIdRoute = ApiTagsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiTagsRoute,
+} as any)
+const ApiTrashIdRoute = ApiTrashIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => ApiTrashRoute,
+} as any)
+const DemoApiNamesRoute = DemoApiNamesRouteImport.update({
+  id: '/demo/api/names',
+  path: '/demo/api/names',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DemoStartApiRequestRoute = DemoStartApiRequestRouteImport.update({
@@ -108,75 +138,19 @@ const DemoStartApiRequestRoute = DemoStartApiRequestRouteImport.update({
   path: '/demo/start/api-request',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoApiNamesRoute = DemoApiNamesRouteImport.update({
-  id: '/demo/api/names',
-  path: '/demo/api/names',
+const DemoStartServerFuncsRoute = DemoStartServerFuncsRouteImport.update({
+  id: '/demo/start/server-funcs',
+  path: '/demo/start/server-funcs',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiTrashIdRoute = ApiTrashIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => ApiTrashRoute,
-} as any)
-const ApiTagsIdRoute = ApiTagsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => ApiTagsRoute,
-} as any)
-const ApiFilesKeyRoute = ApiFilesKeyRouteImport.update({
-  id: '/api/files/$key',
-  path: '/api/files/$key',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiDocumentsIdRoute = ApiDocumentsIdRouteImport.update({
-  id: '/api/documents/$id',
-  path: '/api/documents/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiCorrespondentsIdRoute = ApiCorrespondentsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => ApiCorrespondentsRoute,
-} as any)
-const ApiCategoriesIdRoute = ApiCategoriesIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => ApiCategoriesRoute,
-} as any)
-const DemoStartSsrIndexRoute = DemoStartSsrIndexRouteImport.update({
-  id: '/demo/start/ssr/',
-  path: '/demo/start/ssr/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoStartSsrSpaModeRoute = DemoStartSsrSpaModeRouteImport.update({
-  id: '/demo/start/ssr/spa-mode',
-  path: '/demo/start/ssr/spa-mode',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoStartSsrFullSsrRoute = DemoStartSsrFullSsrRouteImport.update({
-  id: '/demo/start/ssr/full-ssr',
-  path: '/demo/start/ssr/full-ssr',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoStartSsrDataOnlyRoute = DemoStartSsrDataOnlyRouteImport.update({
-  id: '/demo/start/ssr/data-only',
-  path: '/demo/start/ssr/data-only',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiDocumentsIdTagsRoute = ApiDocumentsIdTagsRouteImport.update({
-  id: '/tags',
-  path: '/tags',
+const ApiDocumentsIdCategoryRoute = ApiDocumentsIdCategoryRouteImport.update({
+  id: '/category',
+  path: '/category',
   getParentRoute: () => ApiDocumentsIdRoute,
 } as any)
-const ApiDocumentsIdSuggestionsRoute =
-  ApiDocumentsIdSuggestionsRouteImport.update({
-    id: '/suggestions',
-    path: '/suggestions',
-    getParentRoute: () => ApiDocumentsIdRoute,
-  } as any)
-const ApiDocumentsIdProcessRoute = ApiDocumentsIdProcessRouteImport.update({
-  id: '/process',
-  path: '/process',
+const ApiDocumentsIdCommentsRoute = ApiDocumentsIdCommentsRouteImport.update({
+  id: '/comments',
+  path: '/comments',
   getParentRoute: () => ApiDocumentsIdRoute,
 } as any)
 const ApiDocumentsIdCorrespondentRoute =
@@ -185,15 +159,41 @@ const ApiDocumentsIdCorrespondentRoute =
     path: '/correspondent',
     getParentRoute: () => ApiDocumentsIdRoute,
   } as any)
-const ApiDocumentsIdCommentsRoute = ApiDocumentsIdCommentsRouteImport.update({
-  id: '/comments',
-  path: '/comments',
+const ApiDocumentsIdProcessRoute = ApiDocumentsIdProcessRouteImport.update({
+  id: '/process',
+  path: '/process',
   getParentRoute: () => ApiDocumentsIdRoute,
 } as any)
-const ApiDocumentsIdCategoryRoute = ApiDocumentsIdCategoryRouteImport.update({
-  id: '/category',
-  path: '/category',
+const ApiDocumentsIdSuggestionsRoute =
+  ApiDocumentsIdSuggestionsRouteImport.update({
+    id: '/suggestions',
+    path: '/suggestions',
+    getParentRoute: () => ApiDocumentsIdRoute,
+  } as any)
+const ApiDocumentsIdTagsRoute = ApiDocumentsIdTagsRouteImport.update({
+  id: '/tags',
+  path: '/tags',
   getParentRoute: () => ApiDocumentsIdRoute,
+} as any)
+const DemoStartSsrIndexRoute = DemoStartSsrIndexRouteImport.update({
+  id: '/demo/start/ssr/',
+  path: '/demo/start/ssr/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoStartSsrDataOnlyRoute = DemoStartSsrDataOnlyRouteImport.update({
+  id: '/demo/start/ssr/data-only',
+  path: '/demo/start/ssr/data-only',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoStartSsrFullSsrRoute = DemoStartSsrFullSsrRouteImport.update({
+  id: '/demo/start/ssr/full-ssr',
+  path: '/demo/start/ssr/full-ssr',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoStartSsrSpaModeRoute = DemoStartSsrSpaModeRouteImport.update({
+  id: '/demo/start/ssr/spa-mode',
+  path: '/demo/start/ssr/spa-mode',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const ApiDocumentsIdCommentsCommentIdRoute =
   ApiDocumentsIdCommentsCommentIdRouteImport.update({
@@ -201,16 +201,16 @@ const ApiDocumentsIdCommentsCommentIdRoute =
     path: '/$commentId',
     getParentRoute: () => ApiDocumentsIdCommentsRoute,
   } as any)
-const ApiDocumentsIdSuggestionsSuggestionIdDismissRoute =
-  ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport.update({
-    id: '/$suggestionId/dismiss',
-    path: '/$suggestionId/dismiss',
-    getParentRoute: () => ApiDocumentsIdSuggestionsRoute,
-  } as any)
 const ApiDocumentsIdSuggestionsSuggestionIdAcceptRoute =
   ApiDocumentsIdSuggestionsSuggestionIdAcceptRouteImport.update({
     id: '/$suggestionId/accept',
     path: '/$suggestionId/accept',
+    getParentRoute: () => ApiDocumentsIdSuggestionsRoute,
+  } as any)
+const ApiDocumentsIdSuggestionsSuggestionIdDismissRoute =
+  ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport.update({
+    id: '/$suggestionId/dismiss',
+    path: '/$suggestionId/dismiss',
     getParentRoute: () => ApiDocumentsIdSuggestionsRoute,
   } as any)
 
@@ -453,25 +453,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/trash': {
-      id: '/trash'
-      path: '/trash'
-      fullPath: '/trash'
-      preLoaderRoute: typeof TrashRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/tags': {
-      id: '/tags'
-      path: '/tags'
-      fullPath: '/tags'
-      preLoaderRoute: typeof TagsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/correspondents': {
-      id: '/correspondents'
-      path: '/correspondents'
-      fullPath: '/correspondents'
-      preLoaderRoute: typeof CorrespondentsRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/categories': {
@@ -481,46 +467,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CategoriesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/correspondents': {
+      id: '/correspondents'
+      path: '/correspondents'
+      fullPath: '/correspondents'
+      preLoaderRoute: typeof CorrespondentsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/documents/$id': {
-      id: '/documents/$id'
-      path: '/documents/$id'
-      fullPath: '/documents/$id'
-      preLoaderRoute: typeof DocumentsIdRouteImport
+    '/tags': {
+      id: '/tags'
+      path: '/tags'
+      fullPath: '/tags'
+      preLoaderRoute: typeof TagsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/upload': {
-      id: '/api/upload'
-      path: '/api/upload'
-      fullPath: '/api/upload'
-      preLoaderRoute: typeof ApiUploadRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/trash': {
-      id: '/api/trash'
-      path: '/api/trash'
-      fullPath: '/api/trash'
-      preLoaderRoute: typeof ApiTrashRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/tags': {
-      id: '/api/tags'
-      path: '/api/tags'
-      fullPath: '/api/tags'
-      preLoaderRoute: typeof ApiTagsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/correspondents': {
-      id: '/api/correspondents'
-      path: '/api/correspondents'
-      fullPath: '/api/correspondents'
-      preLoaderRoute: typeof ApiCorrespondentsRouteImport
+    '/trash': {
+      id: '/trash'
+      path: '/trash'
+      fullPath: '/trash'
+      preLoaderRoute: typeof TrashRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/categories': {
@@ -530,11 +495,88 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiCategoriesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/start/server-funcs': {
-      id: '/demo/start/server-funcs'
-      path: '/demo/start/server-funcs'
-      fullPath: '/demo/start/server-funcs'
-      preLoaderRoute: typeof DemoStartServerFuncsRouteImport
+    '/api/correspondents': {
+      id: '/api/correspondents'
+      path: '/api/correspondents'
+      fullPath: '/api/correspondents'
+      preLoaderRoute: typeof ApiCorrespondentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/tags': {
+      id: '/api/tags'
+      path: '/api/tags'
+      fullPath: '/api/tags'
+      preLoaderRoute: typeof ApiTagsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/trash': {
+      id: '/api/trash'
+      path: '/api/trash'
+      fullPath: '/api/trash'
+      preLoaderRoute: typeof ApiTrashRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/upload': {
+      id: '/api/upload'
+      path: '/api/upload'
+      fullPath: '/api/upload'
+      preLoaderRoute: typeof ApiUploadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/documents/$id': {
+      id: '/documents/$id'
+      path: '/documents/$id'
+      fullPath: '/documents/$id'
+      preLoaderRoute: typeof DocumentsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/categories/$id': {
+      id: '/api/categories/$id'
+      path: '/$id'
+      fullPath: '/api/categories/$id'
+      preLoaderRoute: typeof ApiCategoriesIdRouteImport
+      parentRoute: typeof ApiCategoriesRoute
+    }
+    '/api/correspondents/$id': {
+      id: '/api/correspondents/$id'
+      path: '/$id'
+      fullPath: '/api/correspondents/$id'
+      preLoaderRoute: typeof ApiCorrespondentsIdRouteImport
+      parentRoute: typeof ApiCorrespondentsRoute
+    }
+    '/api/documents/$id': {
+      id: '/api/documents/$id'
+      path: '/api/documents/$id'
+      fullPath: '/api/documents/$id'
+      preLoaderRoute: typeof ApiDocumentsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/files/$key': {
+      id: '/api/files/$key'
+      path: '/api/files/$key'
+      fullPath: '/api/files/$key'
+      preLoaderRoute: typeof ApiFilesKeyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/tags/$id': {
+      id: '/api/tags/$id'
+      path: '/$id'
+      fullPath: '/api/tags/$id'
+      preLoaderRoute: typeof ApiTagsIdRouteImport
+      parentRoute: typeof ApiTagsRoute
+    }
+    '/api/trash/$id': {
+      id: '/api/trash/$id'
+      path: '/$id'
+      fullPath: '/api/trash/$id'
+      preLoaderRoute: typeof ApiTrashIdRouteImport
+      parentRoute: typeof ApiTrashRoute
+    }
+    '/demo/api/names': {
+      id: '/demo/api/names'
+      path: '/demo/api/names'
+      fullPath: '/demo/api/names'
+      preLoaderRoute: typeof DemoApiNamesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo/start/api-request': {
@@ -544,109 +586,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoStartApiRequestRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/api/names': {
-      id: '/demo/api/names'
-      path: '/demo/api/names'
-      fullPath: '/demo/api/names'
-      preLoaderRoute: typeof DemoApiNamesRouteImport
+    '/demo/start/server-funcs': {
+      id: '/demo/start/server-funcs'
+      path: '/demo/start/server-funcs'
+      fullPath: '/demo/start/server-funcs'
+      preLoaderRoute: typeof DemoStartServerFuncsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/trash/$id': {
-      id: '/api/trash/$id'
-      path: '/$id'
-      fullPath: '/api/trash/$id'
-      preLoaderRoute: typeof ApiTrashIdRouteImport
-      parentRoute: typeof ApiTrashRoute
-    }
-    '/api/tags/$id': {
-      id: '/api/tags/$id'
-      path: '/$id'
-      fullPath: '/api/tags/$id'
-      preLoaderRoute: typeof ApiTagsIdRouteImport
-      parentRoute: typeof ApiTagsRoute
-    }
-    '/api/files/$key': {
-      id: '/api/files/$key'
-      path: '/api/files/$key'
-      fullPath: '/api/files/$key'
-      preLoaderRoute: typeof ApiFilesKeyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/documents/$id': {
-      id: '/api/documents/$id'
-      path: '/api/documents/$id'
-      fullPath: '/api/documents/$id'
-      preLoaderRoute: typeof ApiDocumentsIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/correspondents/$id': {
-      id: '/api/correspondents/$id'
-      path: '/$id'
-      fullPath: '/api/correspondents/$id'
-      preLoaderRoute: typeof ApiCorrespondentsIdRouteImport
-      parentRoute: typeof ApiCorrespondentsRoute
-    }
-    '/api/categories/$id': {
-      id: '/api/categories/$id'
-      path: '/$id'
-      fullPath: '/api/categories/$id'
-      preLoaderRoute: typeof ApiCategoriesIdRouteImport
-      parentRoute: typeof ApiCategoriesRoute
-    }
-    '/demo/start/ssr/': {
-      id: '/demo/start/ssr/'
-      path: '/demo/start/ssr'
-      fullPath: '/demo/start/ssr/'
-      preLoaderRoute: typeof DemoStartSsrIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/start/ssr/spa-mode': {
-      id: '/demo/start/ssr/spa-mode'
-      path: '/demo/start/ssr/spa-mode'
-      fullPath: '/demo/start/ssr/spa-mode'
-      preLoaderRoute: typeof DemoStartSsrSpaModeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/start/ssr/full-ssr': {
-      id: '/demo/start/ssr/full-ssr'
-      path: '/demo/start/ssr/full-ssr'
-      fullPath: '/demo/start/ssr/full-ssr'
-      preLoaderRoute: typeof DemoStartSsrFullSsrRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/start/ssr/data-only': {
-      id: '/demo/start/ssr/data-only'
-      path: '/demo/start/ssr/data-only'
-      fullPath: '/demo/start/ssr/data-only'
-      preLoaderRoute: typeof DemoStartSsrDataOnlyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/documents/$id/tags': {
-      id: '/api/documents/$id/tags'
-      path: '/tags'
-      fullPath: '/api/documents/$id/tags'
-      preLoaderRoute: typeof ApiDocumentsIdTagsRouteImport
-      parentRoute: typeof ApiDocumentsIdRoute
-    }
-    '/api/documents/$id/suggestions': {
-      id: '/api/documents/$id/suggestions'
-      path: '/suggestions'
-      fullPath: '/api/documents/$id/suggestions'
-      preLoaderRoute: typeof ApiDocumentsIdSuggestionsRouteImport
-      parentRoute: typeof ApiDocumentsIdRoute
-    }
-    '/api/documents/$id/process': {
-      id: '/api/documents/$id/process'
-      path: '/process'
-      fullPath: '/api/documents/$id/process'
-      preLoaderRoute: typeof ApiDocumentsIdProcessRouteImport
-      parentRoute: typeof ApiDocumentsIdRoute
-    }
-    '/api/documents/$id/correspondent': {
-      id: '/api/documents/$id/correspondent'
-      path: '/correspondent'
-      fullPath: '/api/documents/$id/correspondent'
-      preLoaderRoute: typeof ApiDocumentsIdCorrespondentRouteImport
+    '/api/documents/$id/category': {
+      id: '/api/documents/$id/category'
+      path: '/category'
+      fullPath: '/api/documents/$id/category'
+      preLoaderRoute: typeof ApiDocumentsIdCategoryRouteImport
       parentRoute: typeof ApiDocumentsIdRoute
     }
     '/api/documents/$id/comments': {
@@ -656,12 +607,61 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiDocumentsIdCommentsRouteImport
       parentRoute: typeof ApiDocumentsIdRoute
     }
-    '/api/documents/$id/category': {
-      id: '/api/documents/$id/category'
-      path: '/category'
-      fullPath: '/api/documents/$id/category'
-      preLoaderRoute: typeof ApiDocumentsIdCategoryRouteImport
+    '/api/documents/$id/correspondent': {
+      id: '/api/documents/$id/correspondent'
+      path: '/correspondent'
+      fullPath: '/api/documents/$id/correspondent'
+      preLoaderRoute: typeof ApiDocumentsIdCorrespondentRouteImport
       parentRoute: typeof ApiDocumentsIdRoute
+    }
+    '/api/documents/$id/process': {
+      id: '/api/documents/$id/process'
+      path: '/process'
+      fullPath: '/api/documents/$id/process'
+      preLoaderRoute: typeof ApiDocumentsIdProcessRouteImport
+      parentRoute: typeof ApiDocumentsIdRoute
+    }
+    '/api/documents/$id/suggestions': {
+      id: '/api/documents/$id/suggestions'
+      path: '/suggestions'
+      fullPath: '/api/documents/$id/suggestions'
+      preLoaderRoute: typeof ApiDocumentsIdSuggestionsRouteImport
+      parentRoute: typeof ApiDocumentsIdRoute
+    }
+    '/api/documents/$id/tags': {
+      id: '/api/documents/$id/tags'
+      path: '/tags'
+      fullPath: '/api/documents/$id/tags'
+      preLoaderRoute: typeof ApiDocumentsIdTagsRouteImport
+      parentRoute: typeof ApiDocumentsIdRoute
+    }
+    '/demo/start/ssr/': {
+      id: '/demo/start/ssr/'
+      path: '/demo/start/ssr'
+      fullPath: '/demo/start/ssr/'
+      preLoaderRoute: typeof DemoStartSsrIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/start/ssr/data-only': {
+      id: '/demo/start/ssr/data-only'
+      path: '/demo/start/ssr/data-only'
+      fullPath: '/demo/start/ssr/data-only'
+      preLoaderRoute: typeof DemoStartSsrDataOnlyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/start/ssr/full-ssr': {
+      id: '/demo/start/ssr/full-ssr'
+      path: '/demo/start/ssr/full-ssr'
+      fullPath: '/demo/start/ssr/full-ssr'
+      preLoaderRoute: typeof DemoStartSsrFullSsrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/start/ssr/spa-mode': {
+      id: '/demo/start/ssr/spa-mode'
+      path: '/demo/start/ssr/spa-mode'
+      fullPath: '/demo/start/ssr/spa-mode'
+      preLoaderRoute: typeof DemoStartSsrSpaModeRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/api/documents/$id/comments/$commentId': {
       id: '/api/documents/$id/comments/$commentId'
@@ -670,18 +670,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiDocumentsIdCommentsCommentIdRouteImport
       parentRoute: typeof ApiDocumentsIdCommentsRoute
     }
-    '/api/documents/$id/suggestions/$suggestionId/dismiss': {
-      id: '/api/documents/$id/suggestions/$suggestionId/dismiss'
-      path: '/$suggestionId/dismiss'
-      fullPath: '/api/documents/$id/suggestions/$suggestionId/dismiss'
-      preLoaderRoute: typeof ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport
-      parentRoute: typeof ApiDocumentsIdSuggestionsRoute
-    }
     '/api/documents/$id/suggestions/$suggestionId/accept': {
       id: '/api/documents/$id/suggestions/$suggestionId/accept'
       path: '/$suggestionId/accept'
       fullPath: '/api/documents/$id/suggestions/$suggestionId/accept'
       preLoaderRoute: typeof ApiDocumentsIdSuggestionsSuggestionIdAcceptRouteImport
+      parentRoute: typeof ApiDocumentsIdSuggestionsRoute
+    }
+    '/api/documents/$id/suggestions/$suggestionId/dismiss': {
+      id: '/api/documents/$id/suggestions/$suggestionId/dismiss'
+      path: '/$suggestionId/dismiss'
+      fullPath: '/api/documents/$id/suggestions/$suggestionId/dismiss'
+      preLoaderRoute: typeof ApiDocumentsIdSuggestionsSuggestionIdDismissRouteImport
       parentRoute: typeof ApiDocumentsIdSuggestionsRoute
     }
   }
