@@ -11,10 +11,10 @@ allowBuilds:
 # patch/minor releases for these within their existing ranges.
 overrides:
   "@cloudflare/workers-types": 5.20261217.1
-  "@tanstack/react-start": 1.170.1
+  "@tanstack/react-start": 1.170.3
   "@tanstack/react-start-rsc": 0.1.69
   "@tanstack/router-generator": 1.169.0
-  "@tanstack/router-plugin": 1.170.1
+  "@tanstack/router-plugin": 1.170.3
   "@tanstack/start-plugin-core": 1.173.0
   hono: 5.0.3
   lucide-react: 1.94.0
